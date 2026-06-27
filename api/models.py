@@ -1,4 +1,5 @@
 from django.db import models
+from django.contrib.auth.models import User
 
 # Create your models here.
 class Item(models.Model):
@@ -11,10 +12,15 @@ class Item(models.Model):
         return self.name
 
 
-# Poziva /users -> SELECT * FROM users -> Python ORM objekat (objekat iz baze sa rez.)
-# Python ORM objekat -> Serializer -> JSON -> Klijent
+class Profile(models.Model):
 
+    user = models.OneToOneField(User, on_delete=models.CASCADE, related_name="profile")
 
-# Poziva API
-# Dobijamo podatke u vidu JSON-a
-# [ Poziv ] -> Serializer -> [ JSON => Python list ]
+    bio = models.TextField(max_length=500, blank=True)
+    profile_picture = models.ImageField(upload_to="profile_pics/", blank=True, null=True)
+    birth_date = models.DateField()
+    location = models.CharField(max_length=100, blank=True)
+    phone_number = models.CharField(max_length=30, blank=True)
+
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)

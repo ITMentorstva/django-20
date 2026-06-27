@@ -3,7 +3,7 @@ POST http://127.0.0.1:8000/api/register
 Content-Type: application/json
 
 {
-    "username": "TestToma1244",
+    "username": "TestToma1246",
     "email":"toma@gmail.com",
     "password": "12e1d12d11dd2"
 }
@@ -16,15 +16,3 @@ Content-Type: application/json
 {
     "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4MzA1OTYyMCwiaWF0IjoxNzgyNDU0ODIwLCJqdGkiOiI2Y2ZjZDk0M2MxYTY0OWFiODBhNDU2NzNmMTlmOGYyMCIsInVzZXJfaWQiOiI5In0.D-s1EWCrIrylcNjRp9OBJOJClxi4-lr5HZrONWb4C_g"
 }
-
-### access - 5-15minutes - HIGH RISK
-### refresh - 1, 7days, 10 weeks...
-
-### Access moj tajni kljuc za pozivanje API, traje jako kratko jer je HIGH RISK
-### Refresh token sluzi cim istekne access token da generise novi
-
-### Pozivam API sa acces tokenom, 10 minuta kasnije kreiram novi access token jer je stari istekao (kreiram ga sa refreshom)
-
-### JWT -> JSON Web Token
-### Header Authorization: access_token
-### DRF, Knox, PASETO...

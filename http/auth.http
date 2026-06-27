@@ -1,0 +1,26 @@
+### Register a user
+# @name registerUser
+POST http://127.0.0.1:8000/api/register
+Content-Type: application/json
+
+{
+    "username": "TestToma1246",
+    "email":"toma@gmail.com",
+    "password": "12e1d12d11dd2"
+}
+
+
+###
+# @name getProfile
+GET http://127.0.0.1:8000/api/profiles/1/
+Authorization: Bearer {{ access }}
+
+###
+# @name patchBdayDateProfile
+PATCH http://127.0.0.1:8000/api/profiles/1/
+Authorization: Bearer {{ access }}
+Content-Type: application/json
+
+{
+  "birth_date": "2024-06-27"
+}
