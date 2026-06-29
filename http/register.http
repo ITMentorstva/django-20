@@ -3,7 +3,7 @@ POST http://127.0.0.1:8000/api/register
 Content-Type: application/json
 
 {
-    "username": "TestToma1246",
+    "username": "TestToma1258",
     "email":"toma@gmail.com",
     "password": "12e1d12d11dd2"
 }

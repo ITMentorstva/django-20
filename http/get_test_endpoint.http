@@ -6,7 +6,8 @@ Authorization: Bearer {{ access }}
 GET http://127.0.0.1:8000/api/items/3
 
 ###
-GET http://127.0.0.1:8000/api/items/cheapest
+GET http://127.0.0.1:8000/api/items/cheapest/
+Authorization: Bearer {{ access }}
 
 ###
 PATCH http://127.0.0.1:8000/api/items/3/
@@ -17,15 +18,12 @@ Content-Type: application/json
 }
 
 ###
-PUT http://127.0.0.1:8000/api/items/3/
+GET http://127.0.0.1:8000/api/profiles/
 Content-Type: application/json
+Authorization: Bearer {{ access }}
 
-{
-  "price": 20.5,
-  "description": "wqdqwdqwdqwd",
-  "name": "wqdqwdqw"
-}
 
 ###
-DELETE http://127.0.0.1:8000/api/items/7/
+DELETE http://127.0.0.1:8000/api/items/56/
 Accept: application/json
+Authorization: Bearer {{ access }}
